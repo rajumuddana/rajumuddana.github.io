@@ -26,12 +26,12 @@ const profiles = {
     hero: {
       hello: "Hello, I'm",
       title: "Adobe Experience Manager (AEM) Specialist | Java/JEE Developer",
-      lead: "11+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
+      lead: "12+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
     },
     cta: { work: "View experience", contact: "Contact me" },
     nav: { summary: "Profile", skills: "Skills", experience: "Experience", accelerators: "Innovations", achievements: "Achievements", contact: "Contact" },
     stats: [
-      { value: "11+", label: "Years total IT experience" },
+      { value: "12+", label: "Years total IT experience" },
       { value: "9+", label: "Years in AEM" },
       { value: "3", label: "Organisations: Colruyt, Deloitte, Infosys" },
       { value: "20+", label: "Regions served" }
@@ -39,7 +39,7 @@ const profiles = {
     summary: {
       heading: "Profile Summary",
       points: [
-        "Experienced AEM professional with 9+ years of hands-on expertise and 11+ years of overall IT experience, including Java/JEE and Agile delivery.",
+        "Experienced AEM professional with 9+ years of hands-on expertise and 12+ years of overall IT experience, including Java/JEE and Agile delivery.",
         "Adept at designing and implementing scalable CMS solutions for global clients across e-commerce, hospitality and technology domains.",
         "Skilled in AEM Sites, MSM, Workflows, Sling Models, Dispatcher and RESTful integrations.",
         "Proven leadership in mentoring teams, resolving complex production issues and enhancing platform capabilities."
@@ -118,7 +118,7 @@ const profiles = {
     hero: {
       hello: "Hallo, ik ben",
       title: "Adobe Experience Manager (AEM)-specialist | Java/JEE-ontwikkelaar",
-      lead: "Ruim 11 jaar ervaring in IT, waarvan meer dan 9 jaar in AEM. Schaalbare CMS-oplossingen voor internationale klanten in e-commerce, horeca, retail en technologie."
+      lead: "Ruim 12 jaar ervaring in IT, waarvan meer dan 9 jaar in AEM. Schaalbare CMS-oplossingen voor internationale klanten in e-commerce, horeca, retail en technologie."
     },
     cta: { work: "Werkervaring", contact: "Contact" },
     nav: { summary: "Profiel", skills: "Vaardigheden", experience: "Werkervaring", accelerators: "Innovaties", achievements: "Realisaties", contact: "Contact" },
@@ -126,7 +126,7 @@ const profiles = {
     summary: {
       heading: "Profiel",
       points: [
-        "AEM-ontwikkelaar met meer dan 9 jaar ervaring en ruim 11 jaar in IT, met Java/JEE en Agile-werkwijzen.",
+        "AEM-ontwikkelaar met meer dan 9 jaar ervaring en ruim 12 jaar in IT, met Java/JEE en Agile-werkwijzen.",
         "Ontwerpt en implementeert schaalbare CMS-oplossingen voor internationale klanten in e-commerce, horeca en technologie.",
         "Sterk in AEM Sites, MSM, workflows, Sling Models, Dispatcher en REST-integraties.",
         "Begeleidt teams, lost complexe productieproblemen op en verbetert platformfunctionaliteit."
@@ -205,7 +205,7 @@ const profiles = {
     hero: {
       hello: "Bonjour, je suis",
       title: "Spécialiste Adobe Experience Manager (AEM) | Développeur Java/JEE",
-      lead: "Plus de 11 ans d'expérience en informatique, dont plus de 9 ans sur AEM. Solutions CMS évolutives pour des clients internationaux du e-commerce, de l'hôtellerie, du retail et de la technologie."
+      lead: "Plus de 12 ans d'expérience en informatique, dont plus de 9 ans sur AEM. Solutions CMS évolutives pour des clients internationaux du e-commerce, de l'hôtellerie, du retail et de la technologie."
     },
     cta: { work: "Expérience", contact: "Contact" },
     nav: { summary: "Profil", skills: "Compétences", experience: "Expérience", accelerators: "Innovations", achievements: "Réalisations", contact: "Contact" },
@@ -213,7 +213,7 @@ const profiles = {
     summary: {
       heading: "Profil",
       points: [
-        "Développeur AEM avec plus de 9 ans d'expérience et plus de 11 ans en informatique, avec Java/JEE et méthodes Agile.",
+        "Développeur AEM avec plus de 9 ans d'expérience et plus de 12 ans en informatique, avec Java/JEE et méthodes Agile.",
         "Conçoit et met en œuvre des solutions CMS évolutives pour des clients internationaux du e-commerce, de l'hôtellerie et de la technologie.",
         "Maîtrise d'AEM Sites, MSM, workflows, Sling Models, Dispatcher et intégrations REST.",
         "Encadre des équipes, résout des incidents de production complexes et améliore les fonctionnalités des plateformes."
