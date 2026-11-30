@@ -28,6 +28,8 @@ const profiles = {
       title: "Adobe Experience Manager (AEM) | Java/JEE Developer",
       lead: "12+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
     },
+    euHighlight: { title: "" },
+    euBadge: "",
     cta: { work: "View experience", contact: "Contact me" },
     nav: { summary: "Profile", skills: "Skills", experience: "Experience", accelerators: "Innovations", achievements: "Achievements", contact: "Contact" },
     stats: [
