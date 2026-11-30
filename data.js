@@ -126,7 +126,10 @@ const profiles = {
     euBadge: "EU-klant",
     cta: { work: "Werkervaring", contact: "Contact" },
     nav: { summary: "Profiel", skills: "Vaardigheden", experience: "Werkervaring", accelerators: "Innovaties", achievements: "Realisaties", contact: "Contact" },
-    stats: [],
+    stats: [{ value: "12+", label: "Totaal aantal jaren IT-ervaring" },
+      { value: "9+", label: "Jaren bij AEM" },
+      { value: "6", label: "Voltooide projecten" },
+      { value: "3+", label: "Aantal jaren als klant van de EU (Colruyt Group, België)" }],
     summary: {
       heading: "Profiel",
       points: [
@@ -215,7 +218,10 @@ const profiles = {
     euBadge: "Client UE",
     cta: { work: "Expérience", contact: "Contact" },
     nav: { summary: "Profil", skills: "Compétences", experience: "Expérience", accelerators: "Innovations", achievements: "Réalisations", contact: "Contact" },
-    stats: [],
+    stats: [{ value: "12+", label: "Nombre total d'années d'expérience en informatique" },
+      { value: "9+", label: "Années passées chez AEM" },
+      { value: "6", label: "Projets achevés" },
+      { value: "3+", label: "Années de collaboration avec un client de l'UE (Colruyt Group, Belgique)" }],
     summary: {
       heading: "Profil",
       points: [
