@@ -28,13 +28,15 @@ const profiles = {
       title: "Adobe Experience Manager (AEM) Specialist | Java/JEE Developer",
       lead: "12+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
     },
+    euHighlight: { title: "EU client experience", text: "Since Oct 2023 I have worked directly on AEM platforms for Colruyt Group (Belgium): CGA, an e-learning platform for Belgium and France, and RPCG, a retail B2B ordering platform." },
+    euBadge: "EU client",
     cta: { work: "View experience", contact: "Contact me" },
     nav: { summary: "Profile", skills: "Skills", experience: "Experience", accelerators: "Innovations", achievements: "Achievements", contact: "Contact" },
     stats: [
       { value: "12+", label: "Years total IT experience" },
       { value: "9+", label: "Years in AEM" },
-      { value: "3", label: "Organisations: Colruyt, Deloitte, Infosys" },
-      { value: "20+", label: "Regions served" }
+      { value: "6", label: "Projects delivered" },
+      { value: "3+", label: "Years with EU client (Colruyt Group, Belgium)" }
     ],
     summary: {
       heading: "Profile Summary",
@@ -54,7 +56,7 @@ const profiles = {
       rolesLabel: "Roles & Responsibilities",
       jobs: [
         {
-          company: "Colruyt Group India", role: "Software Consultant", period: "Oct 2023 – Present",
+          eu: true, company: "Colruyt Group India", role: "Software Consultant", period: "Oct 2023 – Present",
           projects: [
             { name: "CGA: E-learning Platform for Belgium/France", points: [
               "Individual contributor on an AEM-based platform enabling course bookings for individuals and groups.",
@@ -120,6 +122,8 @@ const profiles = {
       title: "Adobe Experience Manager (AEM)-specialist | Java/JEE-ontwikkelaar",
       lead: "Ruim 12 jaar ervaring in IT, waarvan meer dan 9 jaar in AEM. Schaalbare CMS-oplossingen voor internationale klanten in e-commerce, horeca, retail en technologie."
     },
+    euHighlight: { title: "Ervaring bij Europese klanten", text: "Sinds oktober 2023 werk ik aan AEM-platformen voor Colruyt Group (België): CGA, een e-learningplatform voor België en Frankrijk, en RPCG, een B2B-bestelplatform voor retail." },
+    euBadge: "EU-klant",
     cta: { work: "Werkervaring", contact: "Contact" },
     nav: { summary: "Profiel", skills: "Vaardigheden", experience: "Werkervaring", accelerators: "Innovaties", achievements: "Realisaties", contact: "Contact" },
     stats: [],
@@ -141,7 +145,7 @@ const profiles = {
       rolesLabel: "Taken",
       jobs: [
         {
-          company: "Colruyt Group India", role: "Software Consultant", period: "okt. 2023 – heden",
+          eu: true, company: "Colruyt Group India", role: "Software Consultant", period: "okt. 2023 – heden",
           projects: [
             { name: "CGA: e-learningplatform voor België/Frankrijk", points: [
               "Ontwikkelaar op een AEM-platform waarop particulieren en groepen cursussen boeken.",
@@ -207,6 +211,8 @@ const profiles = {
       title: "Spécialiste Adobe Experience Manager (AEM) | Développeur Java/JEE",
       lead: "Plus de 12 ans d'expérience en informatique, dont plus de 9 ans sur AEM. Solutions CMS évolutives pour des clients internationaux du e-commerce, de l'hôtellerie, du retail et de la technologie."
     },
+    euHighlight: { title: "Expérience auprès de clients européens", text: "Depuis octobre 2023, je travaille sur des plateformes AEM pour Colruyt Group (Belgique) : CGA, une plateforme d'e-learning pour la Belgique et la France, et RPCG, une plateforme de commande B2B pour le retail." },
+    euBadge: "Client UE",
     cta: { work: "Expérience", contact: "Contact" },
     nav: { summary: "Profil", skills: "Compétences", experience: "Expérience", accelerators: "Innovations", achievements: "Réalisations", contact: "Contact" },
     stats: [],
@@ -228,7 +234,7 @@ const profiles = {
       rolesLabel: "Missions",
       jobs: [
         {
-          company: "Colruyt Group India", role: "Software Consultant", period: "oct. 2023 – ce jour",
+          eu: true, company: "Colruyt Group India", role: "Software Consultant", period: "oct. 2023 – ce jour",
           projects: [
             { name: "CGA : plateforme d'e-learning pour la Belgique/France", points: [
               "Développeur sur une plateforme AEM permettant à des particuliers et à des groupes de réserver des formations.",

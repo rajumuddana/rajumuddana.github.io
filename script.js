@@ -1,15 +1,26 @@
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const list = items => `<ul class="bullets">${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
 
-// ---- language: ?lang= > saved choice > browser language > English
+// ---- language: ?lang= > saved choice > EU visitor (timezone + browser language) > browser language > English
+// No IP lookup or third-party call: the visitor's own timezone is used as a privacy-friendly region hint.
 const supported = Object.keys(profiles);
+const tzDefault = {
+  "Europe/Brussels": "nl", "Europe/Amsterdam": "nl",
+  "Europe/Paris": "fr", "Europe/Luxembourg": "fr", "Europe/Monaco": "fr"
+};
 function detectLang() {
   const q = new URLSearchParams(location.search).get("lang");
   if (supported.includes(q)) return q;
   const saved = localStorage.getItem("lang");
   if (supported.includes(saved)) return saved;
-  const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
-  return supported.includes(nav) ? nav : "en";
+  const browser = (navigator.language || "en").slice(0, 2).toLowerCase();
+  let tz = "";
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  if (tz.startsWith("Europe/")) {
+    if (browser === "nl" || browser === "fr") return browser;
+    if (tzDefault[tz]) return tzDefault[tz];
+  }
+  return supported.includes(browser) ? browser : "en";
 }
 
 function render(lang) {
@@ -36,7 +47,7 @@ function render(lang) {
     experience: `<section id="experience"><h3>${esc(ex.heading)}</h3><div class="timeline">
       ${ex.jobs.map(j => `
         <div class="item">
-          <h4>${esc(j.role)} · ${esc(j.company)}</h4>
+          <h4>${esc(j.role)} · ${esc(j.company)}${j.eu ? ` <span class="badge">🇪🇺 ${esc(p.euBadge)}</span>` : ""}</h4>
           <p class="meta">${esc(j.period)}</p>
           ${j.projects.map(pr => `<div class="project"><strong>${esc(pr.name)}</strong>${list(pr.points)}</div>`).join("")}
         </div>`).join("")}
@@ -71,6 +82,7 @@ function render(lang) {
         <a class="btn ghost" href="#contact">${esc(p.cta.contact)}</a>
       </div>
       ${stats}
+      <aside class="eu-callout"><strong>🇪🇺 ${esc(p.euHighlight.title)}</strong><p>${esc(p.euHighlight.text)}</p></aside>
     </section>
     ${order.map(k => sections[k]).join("")}`;
 }
