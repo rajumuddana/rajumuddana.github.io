@@ -52,3 +52,19 @@ section h3 { font-size: 1.6rem; margin: 0 0 1rem; }
 .chips li { background: var(--card); border: 1px solid var(--border); padding: .3rem .8rem; border-radius: 999px; }
 
 footer { text-align: center; color: var(--muted); padding: 3rem 1rem; }
+
+/* --- additions: language switcher, stats, bullets, skills --- */
+.nav-right { display: flex; align-items: center; gap: .6rem; }
+.lang { display: flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.lang button { background: none; border: 0; color: var(--fg); padding: .3rem .6rem; cursor: pointer; font-size: .8rem; font-weight: 600; }
+.lang button.active { background: var(--accent); color: #fff; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 2.5rem; }
+.stats div { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; }
+.stats strong { display: block; font-size: 1.8rem; color: var(--accent); }
+.stats span { color: var(--muted); font-size: .85rem; }
+.bullets { padding-left: 1.2rem; margin: .4rem 0; }
+.bullets li { margin-bottom: .3rem; }
+.project { margin-bottom: .8rem; }
+.skill-row h4 { margin: 1rem 0 0; color: var(--muted); font-size: .9rem; text-transform: uppercase; letter-spacing: .04em; }
+.chips { margin: .4rem 0 0; }
+section[id] { scroll-margin-top: 4rem; }
