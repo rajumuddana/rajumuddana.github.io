@@ -12,7 +12,7 @@ const person = {
 
 const skillGroups = {
   aem: ["AEM Sites", "MSM", "Workflows", "Sling", "JCR", "CAC", "Dispatcher", "Content Fragments", "OSGi Services", "Editable Templates", "Asset Management"],
-  java: ["Java 11", "Servlets", "JSP", "OOP", "Exception Handling", "Multithreading", "Spring Boot"],
+  java: ["Java 11", "Servlets", "OOP", "Exception Handling", "Multithreading", "Spring Boot"],
   web: ["HTML5", "CSS3", "JavaScript", "GraphQL", "JSON"],
   tools: ["Git", "Jenkins", "Jira", "Log4j", "Radar", "Maven", "IntelliJ", "Eclipse", "Docker"],
   methods: ["Agile", "Scrum", "CI/CD", "Code Reviews"]
