@@ -25,7 +25,7 @@ const profiles = {
     pageTitle: "Nagaraju Muddana | AEM & Java Consultant",
     hero: {
       hello: "Hello, I'm",
-      title: "Adobe Experience Manager (AEM) | Java/JEE Developer",
+      title: "Adobe Experience Manager 6.5 (AEM) | Java/JEE Developer",
       lead: "12+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
     },
     euHighlight: { title: "EU client experience", text: "Since Oct 2023 I have worked directly on AEM platforms for Colruyt Group (Belgium): CGA, an e-learning platform for Belgium and France, and RPCG, a retail B2B ordering platform." },
@@ -49,7 +49,7 @@ const profiles = {
     },
     skills: {
       heading: "Technical Skills",
-      labels: { aem: "AEM", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Methodologies" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Methodologies" }
     },
     experience: {
       heading: "Professional Experience",
@@ -119,7 +119,7 @@ const profiles = {
     pageTitle: "Nagaraju Muddana | AEM- en Java-consultant",
     hero: {
       hello: "Hallo, ik ben",
-      title: "Adobe Experience Manager (AEM) | Java/JEE-ontwikkelaar",
+      title: "Adobe Experience Manager 6.5 (AEM) | Java/JEE-ontwikkelaar",
       lead: "Ruim 12 jaar ervaring in IT, waarvan meer dan 9 jaar in AEM. Schaalbare CMS-oplossingen voor internationale klanten in e-commerce, horeca, retail en technologie."
     },
     euHighlight: { title: "Ervaring bij Europese klanten", text: "Sinds oktober 2023 werk ik aan AEM-platformen voor Colruyt Group (België): CGA, een e-learningplatform voor België en Frankrijk, en RPCG, een B2B-bestelplatform voor retail." },
@@ -141,7 +141,7 @@ const profiles = {
     },
     skills: {
       heading: "Vaardigheden",
-      labels: { aem: "AEM", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Werkmethodes" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Werkmethodes" }
     },
     experience: {
       heading: "Werkervaring",
@@ -211,7 +211,7 @@ const profiles = {
     pageTitle: "Nagaraju Muddana | Consultant AEM et Java",
     hero: {
       hello: "Bonjour, je suis",
-      title: "Adobe Experience Manager (AEM) | Développeur Java/JEE",
+      title: "Adobe Experience Manager 6.5 (AEM) | Développeur Java/JEE",
       lead: "Plus de 12 ans d'expérience en informatique, dont plus de 9 ans sur AEM. Solutions CMS évolutives pour des clients internationaux du e-commerce, de l'hôtellerie, du retail et de la technologie."
     },
     euHighlight: { title: "Expérience auprès de clients européens", text: "Depuis octobre 2023, je travaille sur des plateformes AEM pour Colruyt Group (Belgique) : CGA, une plateforme d'e-learning pour la Belgique et la France, et RPCG, une plateforme de commande B2B pour le retail." },
@@ -233,7 +233,7 @@ const profiles = {
     },
     skills: {
       heading: "Compétences",
-      labels: { aem: "AEM", java: "Java / JEE", web: "Web", tools: "Outils & DevOps", methods: "Méthodologies" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Outils & DevOps", methods: "Méthodologies" }
     },
     experience: {
       heading: "Expérience professionnelle",
