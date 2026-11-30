@@ -28,8 +28,8 @@ const profiles = {
       title: "Adobe Experience Manager (AEM) | Java/JEE Developer",
       lead: "12+ years of IT experience, including 9+ years of hands-on AEM expertise, delivering scalable CMS solutions for global clients in e-commerce, hospitality, retail and technology."
     },
-    euHighlight: { title: "" },
-    euBadge: "",
+    euHighlight: { title: "EU client experience", text: "Since Oct 2023 I have worked directly on AEM platforms for Colruyt Group (Belgium): CGA, an e-learning platform for Belgium and France, and RPCG, a retail B2B ordering platform." },
+    euBadge: "EU client",
     cta: { work: "View experience", contact: "Contact me" },
     nav: { summary: "Profile", skills: "Skills", experience: "Experience", accelerators: "Innovations", achievements: "Achievements", contact: "Contact" },
     stats: [
