@@ -15,7 +15,9 @@ const skillGroups = {
   java: ["Java 11", "Servlets", "OOP", "Exception Handling", "Multithreading", "Spring Boot"],
   web: ["HTML5", "CSS3", "JavaScript", "GraphQL", "JSON"],
   tools: ["Git", "Jenkins", "Jira", "Log4j", "Radar", "Maven", "IntelliJ", "Eclipse", "Docker"],
-  methods: ["Agile", "Scrum", "CI/CD", "Code Reviews"]
+  methods: ["Agile", "Scrum", "CI/CD", "Code Reviews"],
+  apigw: ["Centrasite, webmethods"],
+  observability: ["Dynatrace, Kibana"]
 };
 
 const profiles = {
@@ -49,7 +51,7 @@ const profiles = {
     },
     skills: {
       heading: "Technical Skills",
-      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Methodologies" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Methodologies", apigw: "APIGW & Governance", observability: "Observability" }
     },
     experience: {
       heading: "Professional Experience",
@@ -141,7 +143,7 @@ const profiles = {
     },
     skills: {
       heading: "Vaardigheden",
-      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Werkmethodes" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Tools & DevOps", methods: "Werkmethodes", apigw: "APIGW & Governance", observability: "Observability" }
     },
     experience: {
       heading: "Werkervaring",
@@ -233,7 +235,7 @@ const profiles = {
     },
     skills: {
       heading: "Compétences",
-      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Outils & DevOps", methods: "Méthodologies" }
+      labels: { aem: "AEM 6.5", java: "Java / JEE", web: "Web", tools: "Outils & DevOps", methods: "Méthodologies", apigw: "APIGW & Governance", observability: "Observability" }
     },
     experience: {
       heading: "Expérience professionnelle",
