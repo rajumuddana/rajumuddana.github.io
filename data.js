@@ -7,6 +7,7 @@ const person = {
   email: "rajumuddana@gmail.com",
   linkedin: "https://www.linkedin.com/in/nagaraju-muddana-227035126/",
   blog: "http://javapostoffice.blogspot.com",
+  portfolio: "https://rajumuddana.github.io",
   location: "Hyderabad, India"
 };
 
@@ -111,7 +112,7 @@ const profiles = {
         { label: "Leadership", text: "Mentored 4+ junior developers at Deloitte." }
       ]
     },
-    contact: { heading: "Contact", location: "Location", email: "Email", linkedin: "LinkedIn", blog: "Blog" },
+    contact: { heading: "Contact", location: "Location", email: "Email", portfolio: "Portfolio", linkedin: "LinkedIn", blog: "Blog" },
     footer: "All rights reserved."
   },
 
@@ -203,7 +204,7 @@ const profiles = {
         { label: "Coaching", text: "Meer dan 4 junior ontwikkelaars begeleid bij Deloitte." }
       ]
     },
-    contact: { heading: "Contact", location: "Locatie", email: "E-mail", linkedin: "LinkedIn", blog: "Blog" },
+    contact: { heading: "Contact", location: "Locatie", email: "E-mail", portfolio: "Portfolio", linkedin: "LinkedIn", blog: "Blog" },
     footer: "Alle rechten voorbehouden."
   },
 
@@ -295,7 +296,7 @@ const profiles = {
         { label: "Encadrement", text: "Plus de 4 développeurs juniors accompagnés chez Deloitte." }
       ]
     },
-    contact: { heading: "Contact", location: "Localisation", email: "E-mail", linkedin: "LinkedIn", blog: "Blog" },
+    contact: { heading: "Contact", location: "Localisation", email: "E-mail", portfolio: "Portfolio", linkedin: "LinkedIn", blog: "Blog" },
     footer: "Tous droits réservés."
   }
 };
