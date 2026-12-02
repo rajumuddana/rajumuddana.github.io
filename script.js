@@ -59,7 +59,8 @@ function render(lang) {
     contact: `<section id="contact"><h3>${esc(p.contact.heading)}</h3>
       <p>${esc(p.contact.location)}: ${esc(person.location)}</p>
       <p>${esc(p.contact.email)}: <a href="mailto:${esc(person.email)}">${esc(person.email)}</a></p>
-      <p><a href="${esc(person.linkedin)}" target="_blank" rel="noopener">${esc(p.contact.linkedin)}</a> ·
+      <p><a href="${esc(person.portfolio)}" target="_blank" rel="noopener">${esc(p.contact.portfolio)}</a> ·
+         <a href="${esc(person.linkedin)}" target="_blank" rel="noopener">${esc(p.contact.linkedin)}</a> ·
          <a href="${esc(person.blog)}" target="_blank" rel="noopener">${esc(p.contact.blog)}</a></p>
     </section>`
   };
